@@ -1,6 +1,5 @@
 * Hunk: delete stage file hunk
 * Hunk: delete unstage file hunk
-* Hunk: stage unstage file hunk
 * Git pull: add resolve conflict feature
 * Diff: support export *.diff file 
 * Diff: support apply *.diff file
